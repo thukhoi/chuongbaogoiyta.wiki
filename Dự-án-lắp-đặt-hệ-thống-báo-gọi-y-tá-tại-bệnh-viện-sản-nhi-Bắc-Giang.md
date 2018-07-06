@@ -19,5 +19,4 @@ Chuông có khả năng chống nước, chống vỡ, khả năng truyền tín
 Sau khi đưa hệ thống vào sử dụng rất nhiều bệnh nhân ở đây đã vỗ tay hưởng ứng lồng nhiệt, họ vô cùng hạnh phúc vì bệnh viện đã có giải pháp tốt nhất để giúp họ yên tâm hơn trong thời gian điều trị.
 
 Chị Minh bệnh nhân ở đây nói trong niềm vui: Mình sinh mổ, rất khó khăn trong việc đi lại và có nhiều vấn đề nên phải gọi y tá trợ giúp thường xuyên, may mà có nút chuông này không nhiều lúc nhờ  người chạy đi gọi y tá cũng thấy bất tiện quá.
-Trên đây là toàn bộ thông tin về dự án lắp hệ thống báo gọi y tá không dây cho bệnh viện sản nhi Bắc Giang. Cảm ơn bạn đã quan tâm, nếu bạn đang có nhu cầu về sản phẩm liên hệ trực tiếp đến ringo nhé. ngoài ra bạn có thể tham khảo các dự án chúng tôi đã thực hiện tại Link: 
-
+Trên đây là toàn bộ thông tin về dự án lắp hệ thống báo gọi y tá không dây cho bệnh viện sản nhi Bắc Giang. Cảm ơn bạn đã quan tâm, nếu bạn đang có nhu cầu về sản phẩm liên hệ trực tiếp đến ringo nhé.
