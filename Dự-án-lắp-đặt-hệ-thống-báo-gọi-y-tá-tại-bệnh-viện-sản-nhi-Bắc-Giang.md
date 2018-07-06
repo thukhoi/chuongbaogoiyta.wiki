@@ -6,7 +6,7 @@ Nhân viên kỹ thuật lắp đặt: Dương Minh Dũng
 Thời gian thi công lắp đặt: 1 ngày
 bạn có thể tham khảo thêm các nút chuông gọi y tá [tại đây](http://ringo.vn/chuong-goi-y-ta-pc29372.html)
 
-### Giới thiệu về bệnh viện sản nhi Bắc Giang
+### Giới thiệu bệnh viện sản lắp đặt hệ thống chuông gọi y tá không dây
 
 Nằm tại Dĩnh Kế, TP. Bắc Giang, đây là cơ sở chuyên khoa chăm sóc sức khỏe cho mẹ và bé tại Bắc Giang, mỗi ngày bệnh viện đón hàng trăm lượt bệnh nhân đến khám và điều trị bệnh.
 Bệnh viện Sản Nhi có diện tích 2,7 ha, gồm 1 khối nhà 9 tầng, 01 khối nhà 3 tầng, 01 khối nhà 4 tầng với tổng diện tích 2.000 m2 sàn xây dựng và một khối nhà 7 tầng với diện tích 7.000 m2 sàn. Với 400 giường bệnh phục vụ người bệnh, số bệnh nhân điều trị nội trú tại đây luôn trong tình trạng cao.
