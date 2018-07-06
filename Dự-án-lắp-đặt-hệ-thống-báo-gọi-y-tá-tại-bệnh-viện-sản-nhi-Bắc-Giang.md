@@ -12,7 +12,7 @@ Nằm tại Dĩnh Kế, TP. Bắc Giang, đây là cơ sở chuyên khoa chăm s
 Bệnh viện Sản Nhi có diện tích 2,7 ha, gồm 1 khối nhà 9 tầng, 01 khối nhà 3 tầng, 01 khối nhà 4 tầng với tổng diện tích 2.000 m2 sàn xây dựng và một khối nhà 7 tầng với diện tích 7.000 m2 sàn. Với 400 giường bệnh phục vụ người bệnh, số bệnh nhân điều trị nội trú tại đây luôn trong tình trạng cao.
 Nhằm nâng cao chất lượng khám chữa bệnh theo đúng 83 tiêu chí mà bộ y tế đề ra, ban lãnh đạo bệnh viện đã quyết định lắp đặt và đưa hệ thống gọi y tá trực không dây gồm nút chuông ST-100 và bảng hiển thị SR-2003 vào phục vụ bệnh nhân điều trị nội trú.
 
-### Giới thiệu về[chuông gọi y tế](http://ringo.vn/nut-chuong-goi-y-ta-st-1-series-pd96027.html)
+### Giới thiệu về [chuông gọi y tế ST-100 ](http://ringo.vn/nut-chuong-goi-y-ta-st-1-series-pd96027.html)
 Là thiết bị gọi y tá không dây của hãng Syscall Hàn Quốc. Chuông nhỏ gọn, có một nút chức năng gọi, rất dễ sử dụng. Chuông được lắp tại các phòng bệnh và trong nhà vệ sinh, vị trí thuận lợi nhất cho bệnh nhân thực hiện yêu cầu.
 Chuông có khả năng chống nước, chống vỡ, khả năng truyền tín hiệu tốt. Đảm bảo hoạt động tốt phục vụ người bệnh 24/24. Bệnh nhân nhấn nút thấy báo sáng đèn là đã gửi được yêu cầu cho y tá trực, hệ thống truyền tín hiệu đến màn hiển thị thông báo số phòng, tầng bệnh nhân để y tá đáp ứng nhanh chóng.
 
